@@ -2,7 +2,7 @@
 
 **Gestor de TI | Coordenador de Operações de TI | Supervisor de Suporte e Infraestrutura** 
 
-📍 Rio de Janeiro, Brasil | ✉️ wcrangel@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/wellington-correa-rangel-1a94b43b/) 
+📍 Rio de Janeiro, Brasil | ✉️ wcrangel@gmail.com | 🔗 [LinkedIn] https://www.linkedin.com/in/wellington-correa-rangel-1a94b43b 
 
 ---
 
